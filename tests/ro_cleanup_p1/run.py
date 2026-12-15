@@ -6,7 +6,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[2]
 path = "stratosphere/ro/source/impl/ro_service_impl.cpp"
-baseline = "4e3f37038d9e82dde7054897213ab32b2ecf651f"
+baseline = "5a18bc2f00f87a53d229c65d8060e29eeff40b17"
 template = Path(__file__).with_name("harness.cpp.in").read_text()
 flags = "-std=gnu++23 -O2 -Wall -Wextra -Werror -DATMOSPHERE_OS_LINUX"
 flags += " -DATMOSPHERE_ARCH_X64 -DATMOSPHERE_BOARD_GENERIC_LINUX -DATMOSPHERE_IS_STRATOSPHERE"
