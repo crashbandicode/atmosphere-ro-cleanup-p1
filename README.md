@@ -1,4 +1,12 @@
 
+# Atmosphère 1.12.3 + RO failed-load cleanup patch (1.12.3p1)
+
+This fork is upstream Atmosphère 1.12.3 (the corrected December 13 release,
+`5a18bc2f0`) plus one patch: `ro` releases the NRO/BSS mappings when parsing a
+mapped NRO fails, and System Settings shows `AMS 1.12.3p1`. Details:
+[docs/RO-CLEANUP-P1.md](docs/RO-CLEANUP-P1.md). Builds are on the
+[releases page](https://git.syntaxbyexample.com/intpa/atmosphere-ro-cleanup-p1/releases).
+
 ![Banner](img/banner.png?raw=true)
 =====
 
